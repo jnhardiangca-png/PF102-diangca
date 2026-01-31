@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("13.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.controls {
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    bottom: 20px;
+    
+    right: 20px;
+    align-items: center;
+    gap: 20px;
+}
+
+.middle {
+    display: flex;
+    gap: 70px;
+}
+
+.btn {
+    width: 60px;
+    height: 60px;
+    font-size: 17px;
+    border-style: double;
+    cursor: pointer;
+}
+
+.character {
+    width: 200px;
+    position: absolute;
+    top: 30px;
+    left: 50px;
+    transition: all 0.3s ease;
+}
